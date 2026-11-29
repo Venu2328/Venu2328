@@ -1,4 +1,4 @@
-# Draws the red/beige contribution snake used in the "05 — GitHub signal" section.
+# Draws the sakura/ink-wash contribution snake used in the "05 — GitHub signal" section.
 # Output is pushed to the `output` branch, which the README reads from.
 name: Contribution snake
 
@@ -22,8 +22,8 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/snake.svg?color_snake=#B4212A&color_dots=#EADBC6,#E3B9A3,#CF7F69,#B4212A,#7C161D
-            dist/snake-dark.svg?color_snake=#F1E2CC&color_dots=#2A1D1D,#5E2227,#8F242B,#C4343A,#E8615A
+            dist/snake.svg?color_snake=#DE7E6E&color_dots=#ECE5DA,#C9D1DD,#9AA6BA,#4E6586,#2E3D57
+            dist/snake-dark.svg?color_snake=#F2B8B0&color_dots=#1F2733,#2E3D57,#4E6586,#8FA0BC,#D5DCE6
 
       - name: Publish to the output branch
         uses: peaceiris/actions-gh-pages@v4
