@@ -6,7 +6,7 @@
 
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Poster — Sreeram Venugopal. Making things that matter. Founder, researcher, author, developer.">
+<img src="./assets/hero.svg" width="100%" alt="Poster — Sreeram Venugopal. Founder, researcher, author, developer. Making things that matter.">
 
 <br>
 
@@ -124,7 +124,7 @@ SciPhyLabs is licensed to institutions rather than sold to individual students �
 <summary><b>↳ nerd stats</b> &nbsp;<sub>live · public contributions only</sub></summary>
 <br>
 <p align="center">
-<a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img width="78%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=Venu2328&background=F1E2CC&border=170D0D&stroke=DCC6A8&ring=B4212A&fire=B4212A&currStreakNum=170D0D&sideNums=170D0D&currStreakLabel=B4212A&sideLabels=6E5A52&dates=6E5A52&border_radius=18"></a>
+<a href="https://github.com/DenverCoder1/github-readme-streak-stats"><img width="78%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=Venu2328&background=F5EEE5&border=4E6586&stroke=DCD3C6&ring=DE7E6E&fire=DE7E6E&currStreakNum=232A36&sideNums=232A36&currStreakLabel=4E6586&sideLabels=646B7A&dates=646B7A&border_radius=20"></a>
 </p>
 </details>
 
@@ -147,7 +147,7 @@ My inbox is open — I reply faster than you can say *projectile motion*.
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=Venu2328&label=YOU%20ARE%20VISITOR&color=B4212A&style=for-the-badge" alt="Profile visitor count">
+<img src="https://komarev.com/ghpvc/?username=Venu2328&label=YOU%20ARE%20VISITOR&color=4E6586&style=for-the-badge" alt="Profile visitor count">
 
 </div>
 
